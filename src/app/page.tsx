@@ -1,4 +1,4 @@
-"use client"
+"use client";
 
 import { ThemeProvider } from "@/providers/themeProvider/ThemeProvider";
 import NavbarLayoutFloatingOverlay from '@/components/navbar/NavbarLayoutFloatingOverlay/NavbarLayoutFloatingOverlay';
@@ -273,8 +273,6 @@ export default function Home() {
       
       <div id="footer" data-section="footer">
         <FooterBase
-          brandName="PhotoFrame Studio"
-          copyrightText="© 2025 | PhotoFrame Studio"
           columns={[
             {
               title: "Services",
